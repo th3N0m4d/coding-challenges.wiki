@@ -1,4 +1,4 @@
-## 📐 Big O Notation Cheat Sheet
+
 
 Big O describes how an algorithm's performance **scales** with input size `n`. It doesn’t care about hardware or specific constants—it’s all about the growth trend.
 
