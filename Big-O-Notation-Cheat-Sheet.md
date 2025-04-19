@@ -12,6 +12,10 @@ Big O describes how an algorithm's performance **scales** with input size `n`. I
 | `O(2^n)`  | Exponential          | Brutal: doubles with each step                                              | Recursive Fibonacci    |
 | `O(n!)`   | Factorial            | Nightmare: every permutation                                                 | Traveling Salesman     |
 
+
+![image](https://github.com/user-attachments/assets/98fb39ca-5e6e-4915-997a-a6bdc6573963)
+
+
 🧠 **Pro Tips:**
 - `log n` usually means `log₂(n)`
 - If you nest loops → likely `O(n²)` or worse
